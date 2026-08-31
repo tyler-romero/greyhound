@@ -23,7 +23,7 @@ dependencies = [
     "torch>=2.7.1",
     "click>=8.0",
     "rich>=13.0",
-    "nvidia-cutlass-dsl[cu13]==4.5.2; sys_platform != 'darwin'",
+    "nvidia-cutlass-dsl[cu13]==4.7.1; sys_platform != 'darwin'",
 ]
 
 [project.optional-dependencies]
@@ -65,7 +65,7 @@ Documentation = "https://tyler-romero.github.io/greyhound/"
 
 [tool.uv]
 override-dependencies = [
-    "nvidia-cutlass-dsl[cu13]==4.5.2; sys_platform != 'darwin'",
+    "nvidia-cutlass-dsl[cu13]==4.7.1; sys_platform != 'darwin'",
 ]
 
 [tool.setuptools]
